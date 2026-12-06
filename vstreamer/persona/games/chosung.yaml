@@ -1,0 +1,31 @@
+# ============================================================
+# 초성퀴즈 정답 목록 (!초성퀴즈)
+# 정답만 적으면 초성은 자동으로 만들어요. hint는 '!힌트'를 치면 보여줘요.
+# 한글 정답만 넣으세요 (초성을 만들어야 해서).
+# ============================================================
+
+words:
+- {answer: 붐뱁, category: 힙합 스타일, hint: 묵직한 드럼, 90년대 뉴욕 사운드}
+- {answer: 프리스타일, category: 힙합 용어, hint: 즉석에서 하는 랩}
+- {answer: 사이퍼, category: 힙합 용어, hint: 여럿이 둘러서서 돌아가며 하는 랩}
+- {answer: 디스전, category: 힙합 문화, hint: 랩으로 주고받는 말싸움}
+- {answer: 비트박스, category: 힙합 요소, hint: 입으로 만드는 드럼 소리}
+- {answer: 그래피티, category: 힙합 4요소, hint: 벽에 그리는 그림}
+- {answer: 브레이킹, category: 힙합 4요소, hint: 올림픽 종목이 된 춤}
+- {answer: 턴테이블, category: 디제잉, hint: 레코드판을 돌리는 기계}
+- {answer: 샘플링, category: 힙합 용어, hint: 다른 곡의 일부를 따서 쓰기}
+- {answer: 믹스테이프, category: 힙합 용어, hint: 정규 앨범 말고 자유롭게 내는 작품}
+- {answer: 피처링, category: 힙합 용어, hint: 다른 아티스트가 곡에 참여하는 것}
+- {answer: 라임, category: 랩 기술, hint: 비슷한 소리로 끝나는 말 맞추기}
+- {answer: 플로우, category: 랩 기술, hint: 랩이 흘러가는 리듬과 흐름}
+- {answer: 투팍, category: 아티스트, hint: California Love}
+- {answer: 에미넴, category: 아티스트, hint: 영화 8 Mile}
+- {answer: 켄드릭라마, category: 아티스트, hint: 퓰리처상을 받은 래퍼}
+- {answer: 슈가힐갱, category: 아티스트, hint: Rapper's Delight}
+- {answer: 브롱크스, category: 장소, hint: 힙합이 태어난 곳}
+- {answer: 오리온자리, category: 하루가 좋아하는 별자리, hint: 겨울에 잘 보이는 별자리}
+- {answer: 소곱창, category: 하루가 좋아하는 음식, hint: 소주랑 같이 먹으면 최고}
+- {answer: 몬스터, category: 하루가 매일 마시는 것, hint: 하루 한 캔}
+- {answer: 화이트홀, category: 우주, hint: 루카리를 지구에선 이렇게 불러}
+- {answer: 블랙홀, category: 우주, hint: 빛도 빠져나오지 못하는 곳}
+- {answer: 은하수, category: 우주, hint: 밤하늘을 가로지르는 별의 강}

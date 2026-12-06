@@ -1,0 +1,5 @@
+runtime.db
+__pycache__/
+*.tmp
+reports/
+overlay/

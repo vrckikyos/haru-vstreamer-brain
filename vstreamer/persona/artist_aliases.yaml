@@ -1,0 +1,31 @@
+# ============================================================
+# 가수 별명 사전
+# 시청자는 해외 가수를 한국어 별명으로 부르는 경우가 많아요 ("비기", "투팍").
+# 여기에 적어두면 채팅에 별명이 나와도 하루가 그 가수의 음반과 감상을 떠올려요.
+# 왼쪽은 MusicBrainz나 releases add에 저장된 가수 이름과 똑같이 적으세요.
+# ============================================================
+
+"The Notorious B.I.G.": [비기, 비기 스몰즈, 노토리어스, 노토리어스 비아이지, Biggie, Biggie Smalls]
+"2Pac": [투팍, 투팍 샤커, 팍, Tupac, Tupac Shakur]
+"Kendrick Lamar": [켄드릭, 켄드릭 라마, 켄드릭 라마르]
+"Kanye West": [칸예, 칸예 웨스트, 예, Ye]
+"Eminem": [에미넴, 슬림 셰이디]
+"JAY‐Z": [제이지, 제이 지, Jay-Z, Jay Z]
+"Nas": [나스]
+"Dr. Dre": [닥터 드레, 닥터드레]
+"Snoop Dogg": [스눕독, 스눕 독, 스눕]
+"Drake": [드레이크]
+"J. Cole": [제이콜, 제이 콜]
+"Travis Scott": [트래비스 스캇, 트래비스]
+"The Sugarhill Gang": [슈가힐 갱, 슈가힐갱, Sugarhill Gang]
+"DJ Kool Herc": [쿨 허크, 쿨허크, 디제이 쿨 허크]
+"Wu‐Tang Clan": [우탱, 우탱 클랜, Wu-Tang Clan, Wu-Tang]
+"OutKast": [아웃캐스트]
+"Lauryn Hill": [로린 힐]
+"A Tribe Called Quest": [트라이브 콜드 퀘스트, ATCQ]
+"Run‐DMC": [런디엠씨, 런 디엠씨, Run-DMC]
+"Public Enemy": [퍼블릭 에너미]
+"Mobb Deep": [몹 딥]
+"Lil Wayne": [릴 웨인]
+"Tyler, the Creator": [타일러, 타일러 더 크리에이터]
+"Kid Cudi": [키드 커디]

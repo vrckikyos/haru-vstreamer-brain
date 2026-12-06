@@ -1,0 +1,91 @@
+# ============================================================
+# 설정
+# ============================================================
+
+persona_dir: persona     # 성격 데이터 저장공간 폴더
+runtime_db: runtime.db   # 방송하면서 쌓이는 시청자 기억과 답변 기록
+stream_context: 6        # 답할 때 참고할 '방금 전 방송 흐름' 채팅 수
+
+stream:
+  # 하루가 지구에 온 날 (방종인사 "지구에 온 지 n일째!"를 세는 기준, 이날이 1일째)
+  arrival_date: ""          # 첫 방송일을 넣으세요 (아직 미정). 예: "2026-12-20"
+  end_wait_seconds: 10      # 방종인사를 다 말한 뒤 OBS 방송을 끄기까지 기다릴 시간 (방송 딜레이 대비)
+
+obs:
+  # OBS 28 이상: 도구 → WebSocket 서버 설정 → '서버 사용' 체크, 포트와 비밀번호 확인
+  enabled: false            # true로 바꾸면 방종인사 뒤 OBS 방송을 자동으로 꺼요
+  host: localhost
+  port: 4455
+  password_env: OBS_WS_PASSWORD   # 비밀번호는 파일에 적지 말고 이 환경변수에 넣으세요
+
+live_search:
+  # 방송 중에 바로 하는 웹 검색 (Claude일 때만). 검색 요금(1번 약 14원)에 검색 결과를 읽는 토큰 요금이 더 붙고,
+  # 그 채팅에 대한 대답이 몇 초 늦어져요. 비용은 `python main.py cost`에 '랩 검색', '가사 검색'으로 따로 잡혀요.
+  rap_compare: true   # "○○이 하루보다 랩 잘해" → ○○이 실제로 랩을 하는지 검색하고 반응 (같은 이름은 한 번만 검색)
+  lyrics: true        # "○○ 가사 중에 어디가 와닿아?" → 가사를 검색해 하루가 직접 구절을 고르고 이유를 말해요 (가사 원문은 저장 안 함, 고른 이유만 기억)
+  general: true       # 레시피·방법·사실 질문("김치찌개 레시피 알려줘")에 하루가 필요하다고 판단하면 스스로 검색해서 짧게 답해요
+                      # 금지·조심 주제(정치, 의료, 투자 등)에선 검색하지 않아요. 비용은 `cost`의 "대화"에 같이 잡혀요
+  general_max_uses: 1 # 채팅 하나에 검색 최대 몇 번 (1번 약 14원 + 결과 읽는 비용)
+
+rap_writing: true   # "16마디 써봐", "훅 써줘" 같은 부탁에 하루가 직접 가사를 써요 (성격·지식·기억을 재료로, 라임·펀치라인). 쓴 가사는 `python main.py raps`
+
+games:
+  # 게임판, 문제, 점수가 이 파일에 계속 써져요.
+  # OBS: 소스 추가 → 텍스트(GDI+) → '파일에서 읽기' 체크 → 이 파일 선택 (글꼴은 D2Coding 같은 고정폭 추천)
+  overlay_file: overlay/game.txt
+
+ears:
+  # 하루의 '귀' (listen 명령): 유튜브 주소나 음원/뮤비 파일을 듣고 보는 데 Google Gemini API를 써요.
+  # 키 발급: https://aistudio.google.com → Get API key. 키는 환경변수에 넣으세요.
+  model: gemini-2.5-flash          # 쓸 때 aistudio.google.com에서 최신 모델 이름을 확인하세요
+  api_key_env: GEMINI_API_KEY
+
+llm:
+  # 처음엔 dryrun으로 저장공간이 잘 꺼내지는지 확인하고,
+  # 준비되면 아래 중 하나로 바꾸세요.
+  # (AI 없이 확인만 하려면 provider를 dryrun으로 바꾸세요)
+
+  # --- Claude를 쓸 때 (지금 설정) ---
+  provider: anthropic
+  model: claude-sonnet-5-5
+  api_key_env: ANTHROPIC_API_KEY     # 키는 파일에 적지 말고 환경변수에 넣으세요
+
+  # --- OpenAI 또는 내 컴퓨터의 Ollama / LM Studio를 쓸 때 ---
+  # provider: openai_compatible
+  # base_url: http://localhost:11434/v1   # Ollama 예시
+  # model: 사용할-모델-이름
+  # api_key_env: OPENAI_API_KEY          # 로컬 모델이면 필요 없음
+
+  temperature: 0.9   # OpenAI/로컬 모델에서만 써요 (최신 Claude는 이 값을 받지 않아요)
+  max_tokens: 1024   # Claude는 답하기 전에 생각도 하니 넉넉하게 (답변 길이는 성격 파일의 max_sentences로 조절)
+  effort: low        # Claude 전용: 방송 답변은 빨라야 하니 low 추천 (low / medium / high)
+
+  # --- 비용 아끼기와 기록 ---
+  cache: true        # Claude 전용: 매번 똑같은 성격 부분을 캐시해서 싸게 다시 읽어요 (5분 동안 채팅이 없으면 다시 저장)
+  # 비용 계산에 쓰는 요금표 (100만 토큰당 달러). 아래는 Claude Sonnet 5.5 기준이에요.
+  # 모델을 바꾸면 https://platform.claude.com/docs/en/about-claude/pricing 에서 확인해서 고치세요.
+  # 여기 숫자는 '기록용 계산'에만 쓰여요. 실제 청구 금액은 Claude 콘솔의 Usage/Billing이 정확해요.
+  prices:
+    input: 2.0              # 입력
+    output: 10.0            # 출력 (하루가 생각한 것 포함)
+    cache_read: 0.10        # 캐시에서 읽기
+    cache_write: 2.5        # 캐시에 저장 (5분 캐시 = 입력의 1.25배)
+    web_search_per_1000: 10 # 웹 검색 1,000번당 (방송 후 사실 확인)
+  usd_to_krw: 1400          # 원화로 보여줄 때 쓰는 환율 (대략)
+
+free_llm:
+  # 돈 안 드는 연습용 연결: 명령 뒤에 --free 를 붙이면 위의 Claude 대신 이걸 써요.
+  #   예) python main.py chat --test --free
+  # Google AI Studio 무료 등급 (https://aistudio.google.com → Get API key, 결제 정보 없이 만든 키)
+  # ※ 무료 등급은 하루 요청 수 제한이 있고 (aistudio.google.com/rate-limit 에서 확인),
+  #   대화 내용이 Google 서비스 개선에 쓰일 수 있어요. 시청자 진짜 채팅이 아니라 연습용으로만 쓰세요.
+  # ※ 방송 중 웹 검색(랩 비교)과 방송 후 사실 확인은 Claude 전용이라 --free 에서는 건너뛰어요.
+  provider: openai_compatible
+  base_url: https://generativelanguage.googleapis.com/v1beta/openai
+  model: gemini-3.5-flash-lite     # 무료 모델 중 빠르고 안 붐비는 것 (gemini-3.8-flash는 무료 사용자가 몰려 자주 멈춤)
+  api_key_env: GEMINI_API_KEY      # '귀'(listen)와 같은 키
+  temperature: 0.9
+  max_tokens: 2048                 # Gemini는 생각하는 데도 이 한도를 써서 넉넉하게
+  extra:                           # 이 모델에만 보내는 추가 설정
+    reasoning_effort: low          # 빨리 답하게 생각을 짧게
+  prices: {}                       # 무료라 비용 0원으로 기록

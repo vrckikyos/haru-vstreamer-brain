@@ -1,0 +1,18 @@
+# ============================================================
+# 스무고개 정답 후보 (!스무고개) — 하루가 하나를 몰래 고르고, 시청자가 예/아니오 질문으로 맞혀요.
+# 질문에 예/아니오로 답하려면 AI가 연결돼 있어야 해요 (dryrun에서는 '모르겠어'로 답해요).
+# ============================================================
+
+answers:
+- {answer: 턴테이블, category: 물건}
+- {answer: 마이크, category: 물건}
+- {answer: 떡볶이, category: 음식}
+- {answer: 소곱창, category: 음식}
+- {answer: 고양이, category: 동물}
+- {answer: 펭귄, category: 동물}
+- {answer: 달, category: 우주}
+- {answer: 토성, category: 우주}
+- {answer: 편의점, category: 장소}
+- {answer: 노래방, category: 장소}
+- {answer: 우산, category: 물건}
+- {answer: 운동화, category: 물건}

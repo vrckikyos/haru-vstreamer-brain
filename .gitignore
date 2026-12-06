@@ -1,0 +1,8 @@
+# 올리지 않는 것
+__pycache__/
+*.db
+*.tmp
+reports/
+overlay/
+.env
+.claude/settings.local.json
