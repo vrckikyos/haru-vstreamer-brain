@@ -1,0 +1,139 @@
+================================================================
+              🎨 하루 PixAI 명령어 세트 (2026-12-06)
+================================================================
+
+[정한 외형]
+  · 사람 모습(폴리모프), 23살 여성
+  · 머리 : 은발 → 아래로 갈수록 푸른색
+  · 눈   : 푸른 눈동자, 왼쪽 위에 작고 하얀 별 모양 하이라이트
+  · 장식 : 루카리(빛나는 하얀 고리) 머리핀
+  · 옷   : 여신풍 드레스, 어깨·윗가슴 드러남,
+           아래로 갈수록 하얀색 → 푸른색
+
+
+----------------------------------------------------------------
+ A. 태그 방식 (Haruka 같은 SDXL 계열 모델용)
+----------------------------------------------------------------
+▶ 긍정 명령어 (Prompt) — 상반신
+
+masterpiece, best quality, very aesthetic, anime style, 1girl, solo,
+adult woman, mature female, 23 years old, slender, elegant,
+long hair, silver hair, gradient hair, blue hair tips, silver to blue hair,
+blue eyes, sparkling eyes, small white star-shaped highlight in eyes,
+hairpin, glowing white ring hairpin, celestial hair ornament,
+goddess, white dress, off-shoulder dress, bare shoulders, collarbone,
+gradient dress, white to blue dress, flowing fabric, ethereal,
+gentle smile, looking at viewer, upper body,
+soft lighting, starry sky background, sparkles
+
+▶ 전신 버전 : 위에서 "upper body" → "full body, standing" 로 바꾸기
+▶ 방송 아바타용(배경 없이) : "starry sky background, sparkles"
+   → "simple background, white background" 로 바꾸기
+
+▶ 네거티브 명령어 (Negative Prompt)
+
+lowres, worst quality, low quality, bad anatomy, bad hands,
+extra fingers, missing fingers, deformed, blurry, jpeg artifacts,
+watermark, signature, text, logo,
+child, loli, petite, flat chest, chibi,
+animal ears, tail, horns, wings,
+3d, realistic, photorealistic,
+nsfw, cleavage cutout, revealing clothes,
+multiple girls, heterochromia, red eyes, yellow eyes, black hair
+
+
+----------------------------------------------------------------
+ B. 문장 방식 (Tsubaki 계열 모델용 — 문장을 더 잘 알아들음)
+----------------------------------------------------------------
+An anime-style illustration of a 23-year-old woman who is a gentle
+goddess from a distant planet. She has long silver hair that gradually
+turns blue toward the ends. Her eyes are clear blue, each with a small
+white star-shaped highlight in the upper left. She wears a hairpin
+shaped like a softly glowing white ring. She wears an elegant
+off-the-shoulder goddess dress that shows her shoulders and upper chest;
+the dress is white at the top and gradually fades to blue toward the
+hem. Calm, kind smile, looking at the viewer. Upper body, soft light,
+starry night sky with sparkles in the background. High quality, clean
+lineart, soft cel shading.
+
+
+----------------------------------------------------------------
+ B-2. 실제로 뽑아본 결과 (2026-12-06, Tsubaki.3, 3:5 XL)
+----------------------------------------------------------------
+  · 1차 = 위 B 문장 그대로  → ★ 사용자 선택 (앞머리, 얼굴 분위기 좋음)
+                              아쉬운 점: 드레스가 수건처럼 밋밋함
+  · 2차 = 드레스를 쉬폰·은색 별 장식으로 바꾼 버전
+          → 여신 느낌은 좋지만 이마 깐 머리, 올려다보는 각도로 바뀜
+
+  [다음에 시도할 3차 안: 1차 얼굴 유지 + 드레스만 조금 고급스럽게]
+  1차 문장에서 드레스 문장만 이렇게 바꾸고, 머리 문장을 하나 추가:
+  "She has straight blunt bangs covering her forehead."
+  "She wears an elegant off-the-shoulder goddess dress with soft
+   layered fabric and a thin silver trim; it shows her shoulders and
+   upper chest, and fades from white at the top to blue at the hem."
+  "Eye-level view."
+
+
+----------------------------------------------------------------
+ ★ 현재 기준 그림 : pixai_하루/3차/하루_3차_5.webp (사용자 선택)
+----------------------------------------------------------------
+  긴 은발 + 일자 앞머리 + 옆머리 고리 머리핀, 별 하이라이트 눈,
+  양어깨가 드러나는 프릴 드레스(은색 테두리, 흰색→파란색)
+
+  [이 그림을 만든 명령어 — Tsubaki.3 / 3:5 / XL]
+An anime-style illustration of a 23-year-old adult woman who is a
+gentle goddess from a distant planet. She has long silver hair that
+gradually turns blue toward the ends, with soft straight bangs covering
+her forehead. Her eyes are clear blue, each with a small white
+star-shaped highlight in the upper left. She wears a hairpin shaped
+like a softly glowing white ring. She wears an elegant off-the-shoulder
+goddess dress made of soft layered fabric with a thin silver trim along
+the neckline; it shows both shoulders and her upper chest, and the dress
+is white at the top and gradually fades to blue toward the hem. Calm,
+kind smile, head slightly tilted, looking at the viewer. Eye-level view,
+upper body, soft light, starry night sky with the Milky Way and
+sparkles in the background. High quality, clean lineart, soft cel
+shading.
+
+  [네거티브] B의 네거티브 + ", forehead, from below"
+
+
+----------------------------------------------------------------
+ ★ 전신 설정화 (배경 없음) — Tsubaki.3 / 9:16 / XL, 4장씩
+----------------------------------------------------------------
+  위 기준 문장 앞에 "Character design reference, full body,
+  [front view / side view, profile facing left / back view, seen
+  from behind]." 를 붙이고, 배경 문장을 이것으로 바꿈:
+  "Whole body visible from head to feet, centered. Plain pure white
+   background, no scenery, no shadows on the background."
+  드레스는 "floor-length ... ruffled fabric" 로 바닥까지.
+  네거티브 추가: multiple views, cropped, close-up, upper body,
+                starry sky, scenery, detailed background
+  뒷면은 머리를 묶어버리기 쉬움 → 문장에 "completely loose and down,
+  straight with a slight soft wave toward the ends, not tied, no
+  ponytail" 추가, 네거티브에 "ponytail, low ponytail, tied hair,
+  hair tie, braid, hair bun, updo, curly hair, face visible" 추가
+
+  [선택한 설정화] 정면 = 전신_정면_4 / 측면 = 전신_측면_4 /
+                  뒷면 = 뒷면_생머리_1  (캐릭터_그림 폴더에 저장)
+
+
+----------------------------------------------------------------
+ C. 추천 설정 & 팁
+----------------------------------------------------------------
+  · 크기 : 상반신·얼굴 → 세로형(예: 832×1216)
+           전신 → 세로형 더 길게
+  · 처음엔 4장씩 뽑아서 마음에 드는 얼굴을 고르기
+  · 마음에 드는 그림이 나오면 그 그림의 "시드(seed)" 값을
+    적어두면, 같은 얼굴로 옷·포즈만 바꿔 뽑기 쉬워요
+  · 특징이 약하게 나오면 강조 : (gradient hair:1.2)
+    처럼 괄호와 숫자로 감싸기 (모델에 따라 안 먹힐 수 있음)
+  · 별 하이라이트는 AI가 작게 그리기 어려워서 잘 안 나올 수
+    있어요. 안 나오면 "star-shaped pupils"(눈동자 자체가 별)
+    로 바꾸거나, 나중에 그림에서 직접 찍어 넣는 게 확실해요
+  · 그림체를 올려준 참고 그림처럼 맞추고 싶으면 PixAI에서
+    마음에 드는 그림체 LoRA를 골라 함께 쓰기 (모델 계열 맞추기)
+  · 참고 그림의 캐릭터(호랑이 귀, 방울, 의상)는 따라 하지 않게
+    네거티브에 animal ears 를 넣어 둠
+
+================================================================
