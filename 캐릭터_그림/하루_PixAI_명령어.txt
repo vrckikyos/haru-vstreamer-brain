@@ -122,6 +122,87 @@ shading.
 
 
 ----------------------------------------------------------------
+ ★ 리깅용 입 벌림 · 눈 감음 (2026-12-06)
+----------------------------------------------------------------
+  전신_정면 4번 그림 → 그림 왼쪽 연필(Edit) → "Edit with Text"
+  (Tsubaki.3, 한 장에 5,300 크레딧). 결과 크기가 원본과 같음.
+    하루_전신_정면_입벌림.png
+      "Open her mouth wide as if she is talking happily, like saying
+       "ah", showing the inside of the mouth and a little tongue.
+       Change only the mouth. Keep everything else exactly the same:
+       same face, same eyes, same hair, same pose, same dress, same
+       white background, same framing."
+    하루_전신_정면_눈감음.png
+      "Make her eyes gently closed, peaceful closed eyes drawn as soft
+       curved eyelash lines with eyelashes, like a calm blink. Change
+       only the eyes. Keep everything else exactly the same: (...)"
+  ※ 나머지 부분도 살짝 다시 그려지지만, auto_rig.py가 입/눈 자리만 오려 씀.
+
+  ▶ 다시 그림 (2026-12-06 밤) — 위 버전은 입이 너무 크고(혀까지), 감은 눈이
+    붉고 흐릿해서 전문 Live2D처럼 '단계 그림'으로 다시 뽑음:
+    하루_전신_정면_입조금벌림.png (새로 추가, 립싱크 중간 단계)
+      "Open her mouth just slightly, as in the middle of speaking softly:
+       lips parted a little, a small dark-red opening with a thin hint of
+       upper teeth. Keep the mouth small, about the same width as her
+       original smile, with the same clean thin line art. No tongue.
+       Change only the mouth. Keep everything else exactly the same: (...)"
+    하루_전신_정면_입벌림.png (덮어씀)
+      "Open her mouth naturally as if she is talking and saying "a": a
+       medium-sized, softly rounded open mouth, showing a little of the
+       upper teeth and the dark red inside of the mouth, the tongue resting
+       low and barely visible. Not too wide, natural for normal speech (...)"
+    하루_전신_정면_눈감음.png (덮어씀)
+      "Make her eyes gently closed, like the middle of a natural calm blink.
+       Draw each closed eye as one thin, clean, sharp eyelash line in the
+       same dark gray-brown color and thickness as her original upper
+       eyelashes, curving slightly downward (...) No red or pink on the
+       eyelids, no blur, no shading. Change only the eyes. (...)"
+
+  ▶ 새 컨셉: 앞을 못 보는 하루 (2026-12-06 밤)
+    설정: 눈의 빛을 아델리아 중심에 생명의 원천으로 심어서 앞을 못 봄 → 늘 눈을 감고 있음.
+    의상 · 머리는 그대로, 눈만 감음. 리깅할 때 베일을 썼다 벗었다 할 수 있게 베일 버전도 따로.
+    하루_전신_정면_눈감음.png  (이미 있던 그림 그대로 = 새 기준 정면)
+    하루_전신_측면_눈감음.png  측면 4번 그림 → Edit with Text:
+      "Make her eyes gently closed, peaceful closed eyes like she is calmly at
+       rest. Draw the closed eye as one thin, clean, sharp eyelash line (...)
+       Change only the eyes. Keep everything else exactly the same: same face,
+       same profile angle, same hair, same hairpin, same pose, same dress (...)"
+    하루_전신_정면_베일.png  정면_눈감음 그림 → Edit with Text:
+      "Add a sheer white see-through lace veil, like a Catholic chapel veil
+       (mantilla), resting lightly on top of her head and draped forward so its
+       soft translucent edge hangs over her eyes down to the bridge of her nose,
+       then falls gently over her hair to her shoulders. (...) Change nothing
+       else: same face, same closed eyes, same smile, same hair (...)"
+    ※ 뒷면은 얼굴이 안 보여서 그대로 씀.
+    ▷ 턱 둥글게 (2026-12-07): PixAI Edit("chin a little shorter and softly
+      rounded ... change only the chin")은 눈 · 입 · 얼굴 위치까지 살짝 다시
+      그려서 안 씀(눈 위치를 맞춰 보면 턱 모양도 거의 그대로였음).
+      대신 Claude가 정면_눈감음 · 정면_베일 그림의 턱선만 직접 고침:
+      처음 하루(기준_상반신)처럼 V자 → 부드럽게 둥근 턱(끝은 살짝 남김),
+      턱선을 통째로 옮기고 선은 원래 색 · 굵기로 다시 그림.
+      입 아래부터 턱 밑까지만 바뀌고 나머지 픽셀은 그대로.
+      (첫 시도: 턱 끝만 납작하게 → 어색, 두 번째: 너무 둥긂 → 8가지 중 6번 선택
+       = 끝은 살짝 남기고 둥글게 + 턱선 양옆 조금 통통하게)
+      측면_눈감음도 턱 끝 꺾인 모서리만 6번처럼 살짝 둥글게 다듬음(약 23×21px만 바뀜).
+      고치기 전 그림: 후보/새컨셉_턱수정전/
+      ※ 옛 자동 리깅 모델(--eyes-closed)에 이 그림을 쓰면 턱 차이도 오려지니,
+        그때는 후보 폴더의 고치기 전 그림을 쓰기.
+
+  ▶ 모음 입 모양 '이 · 우 · 에 · 오' (2026-12-06 밤) — 전문 VTuber 립싱크용
+    모두 "Change her mouth only, as if she is saying "?" while talking: ...
+    Change only the mouth. Keep everything else exactly the same: (...)"
+    하루_전신_정면_입이.png  "i" (ee): lips stretched gently sideways into a
+       wide, thin, flat opening, upper and lower teeth lightly visible (...)
+       → 결과가 웃는 입처럼 조금 큼. 어색하면 덜 웃게 다시 뽑기
+    하루_전신_정면_입우.png  "u" (oo): lips gently pushed forward and rounded
+       into a small pout with a small round dark opening in the center (...)
+    하루_전신_정면_입에.png  "e" (eh): a medium-small open mouth in a wide
+       horizontal oval, a bit wider than tall, upper teeth lightly visible (...)
+    하루_전신_정면_입오.png  "o" (oh): lips rounded into a medium-sized
+       vertical oval opening, taller than wide (...)
+
+
+----------------------------------------------------------------
  📁 후보 폴더 (캐릭터_그림/후보/) — 뽑았던 그림 전부
 ----------------------------------------------------------------
   1차               기본 명령어 (드레스 밋밋) — 1번이 마음에 들었음

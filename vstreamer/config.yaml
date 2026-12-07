@@ -18,6 +18,12 @@ obs:
   port: 4455
   password_env: OBS_WS_PASSWORD   # 비밀번호는 파일에 적지 말고 이 환경변수에 넣으세요
 
+avatar:
+  # 하루 아바타 화면 (저장소의 auto_rig 폴더 → python auto_rig.py 로 켬)
+  # 켜져 있으면 하루가 대답할 때 표정이 바뀌고 입이 움직여요. 꺼져 있으면 조용히 건너뛰어요.
+  enabled: true
+  url: http://127.0.0.1:8765
+
 live_search:
   # 방송 중에 바로 하는 웹 검색 (Claude일 때만). 검색 요금(1번 약 14원)에 검색 결과를 읽는 토큰 요금이 더 붙고,
   # 그 채팅에 대한 대답이 몇 초 늦어져요. 비용은 `python main.py cost`에 '랩 검색', '가사 검색'으로 따로 잡혀요.

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>하루 자동 리깅</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="msg"></div>
+</div>
+
+<aside id="panel">
+  <header>
+    <h1>🎭 자동 리깅</h1>
+    <select id="modelSelect" title="모델 고르기"></select>
+  </header>
+
+  <section>
+    <h2>움직임</h2>
+    <label><input type="checkbox" id="optIdle" checked> 자동 움직임 (눈 깜빡임 · 숨쉬기 · 살랑살랑)</label>
+    <label><input type="checkbox" id="optMouse"> 마우스 쳐다보기</label>
+    <label><input type="checkbox" id="optMic"> 마이크로 입 움직이기 (립싱크)</label>
+    <label><input type="checkbox" id="optTalk"> 말하는 흉내 (마이크 없이 시험)</label>
+    <div class="row">
+      <span>배경</span>
+      <select id="bgSelect">
+        <option value="checker">체크무늬</option>
+        <option value="green">초록 (크로마키)</option>
+        <option value="dark">어두운색</option>
+        <option value="none">투명</option>
+      </select>
+    </div>
+  </section>
+
+  <section>
+    <h2>표정 · 말하기</h2>
+    <p class="muted">하루 두뇌(채팅 연습)가 대답할 때도 여기로 표정과 말하기가 자동으로 와요.</p>
+    <div id="exprButtons" class="buttons"></div>
+    <button id="btnTalk" class="small">🗣 3초 말하기</button>
+  </section>
+
+  <section>
+    <h2>조절값<button id="btnAuto" class="small" title="손으로 움직인 값을 자동으로 되돌리기">자동으로 되돌리기</button></h2>
+    <div id="sliders"></div>
+  </section>
+
+  <section>
+    <h2>레이어 역할 <span id="summary" class="muted"></span></h2>
+    <p class="muted">이름으로 자동 분류했어요. 틀린 건 골라서 고치고 <b>저장</b>을 눌러 주세요. 이름에 마우스를 올리면 그 레이어가 깜빡여요.</p>
+    <div id="warnings"></div>
+    <div id="layers"></div>
+    <button id="btnSave" class="primary">💾 저장</button>
+    <span id="saveMsg" class="muted"></span>
+  </section>
+
+  <section>
+    <h2>OBS에 띄우기</h2>
+    <p class="muted">OBS → 소스 추가 → 브라우저 → 아래 주소 붙여넣기 (배경 투명)</p>
+    <input id="obsUrl" readonly onclick="this.select()">
+  </section>
+</aside>
+
+<script src="rig.js"></script>
+</body>
+</html>

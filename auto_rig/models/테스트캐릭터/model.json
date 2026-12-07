@@ -1,0 +1,458 @@
+{
+ "name": "테스트캐릭터",
+ "source": "테스트캐릭터.psd",
+ "width": 1000,
+ "height": 1400,
+ "scale": 1,
+ "anchors": {
+  "head_center": [
+   500,
+   422.5
+  ],
+  "head_radius": 195.5,
+  "neck": [
+   500,
+   618
+  ],
+  "body_bottom": [
+   500,
+   1400
+  ]
+ },
+ "layers": [
+  {
+   "id": 0,
+   "name": "뒷머리",
+   "folders": [],
+   "file": "000.png",
+   "bbox": [
+    237,
+    128,
+    763,
+    963
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "back_hair",
+   "side": null,
+   "depth": -0.7,
+   "sway": 1
+  },
+  {
+   "id": 1,
+   "name": "목",
+   "folders": [],
+   "file": "001.png",
+   "bbox": [
+    452,
+    517,
+    548,
+    683
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "neck",
+   "side": null,
+   "depth": -0.1,
+   "sway": 0
+  },
+  {
+   "id": 2,
+   "name": "몸 (드레스)",
+   "folders": [],
+   "file": "002.png",
+   "bbox": [
+    197,
+    637,
+    803,
+    1400
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "body",
+   "side": null,
+   "depth": 0,
+   "sway": 0
+  },
+  {
+   "id": 3,
+   "name": "얼굴",
+   "folders": [
+    "머리"
+   ],
+   "file": "003.png",
+   "bbox": [
+    327,
+    227,
+    673,
+    618
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "face",
+   "side": null,
+   "depth": 0.35,
+   "sway": 0
+  },
+  {
+   "id": 4,
+   "name": "볼터치",
+   "folders": [
+    "머리"
+   ],
+   "file": "004.png",
+   "bbox": [
+    351,
+    466,
+    650,
+    525
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "blush",
+   "side": null,
+   "depth": 0.55,
+   "sway": 0
+  },
+  {
+   "id": 5,
+   "name": "눈 흰자 L",
+   "folders": [
+    "머리"
+   ],
+   "file": "005.png",
+   "bbox": [
+    375,
+    392,
+    485,
+    473
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_white",
+   "side": "L",
+   "depth": 0.6,
+   "sway": 0
+  },
+  {
+   "id": 6,
+   "name": "눈동자 L",
+   "folders": [
+    "머리"
+   ],
+   "file": "006.png",
+   "bbox": [
+    397,
+    389,
+    463,
+    475
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "iris",
+   "side": "L",
+   "depth": 0.62,
+   "sway": 0
+  },
+  {
+   "id": 7,
+   "name": "속눈썹 L",
+   "folders": [
+    "머리"
+   ],
+   "file": "007.png",
+   "bbox": [
+    371,
+    382,
+    489,
+    426
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "lash",
+   "side": "L",
+   "depth": 0.65,
+   "sway": 0
+  },
+  {
+   "id": 8,
+   "name": "감은눈 L",
+   "folders": [
+    "머리"
+   ],
+   "file": "008.png",
+   "bbox": [
+    379,
+    434,
+    482,
+    463
+   ],
+   "visible": false,
+   "blend": "normal",
+   "role": "eye_closed",
+   "side": "L",
+   "depth": 0.65,
+   "sway": 0
+  },
+  {
+   "id": 9,
+   "name": "눈썹 L",
+   "folders": [
+    "머리"
+   ],
+   "file": "009.png",
+   "bbox": [
+    381,
+    342,
+    480,
+    369
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "brow",
+   "side": "L",
+   "depth": 0.75,
+   "sway": 0
+  },
+  {
+   "id": 10,
+   "name": "눈 흰자 R",
+   "folders": [
+    "머리"
+   ],
+   "file": "010.png",
+   "bbox": [
+    515,
+    392,
+    625,
+    473
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_white",
+   "side": "R",
+   "depth": 0.6,
+   "sway": 0
+  },
+  {
+   "id": 11,
+   "name": "눈동자 R",
+   "folders": [
+    "머리"
+   ],
+   "file": "011.png",
+   "bbox": [
+    537,
+    389,
+    603,
+    475
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "iris",
+   "side": "R",
+   "depth": 0.62,
+   "sway": 0
+  },
+  {
+   "id": 12,
+   "name": "속눈썹 R",
+   "folders": [
+    "머리"
+   ],
+   "file": "012.png",
+   "bbox": [
+    511,
+    382,
+    629,
+    426
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "lash",
+   "side": "R",
+   "depth": 0.65,
+   "sway": 0
+  },
+  {
+   "id": 13,
+   "name": "감은눈 R",
+   "folders": [
+    "머리"
+   ],
+   "file": "013.png",
+   "bbox": [
+    519,
+    434,
+    622,
+    463
+   ],
+   "visible": false,
+   "blend": "normal",
+   "role": "eye_closed",
+   "side": "R",
+   "depth": 0.65,
+   "sway": 0
+  },
+  {
+   "id": 14,
+   "name": "눈썹 R",
+   "folders": [
+    "머리"
+   ],
+   "file": "014.png",
+   "bbox": [
+    521,
+    342,
+    620,
+    369
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "brow",
+   "side": "R",
+   "depth": 0.75,
+   "sway": 0
+  },
+  {
+   "id": 15,
+   "name": "코",
+   "folders": [
+    "머리"
+   ],
+   "file": "015.png",
+   "bbox": [
+    490,
+    497,
+    505,
+    521
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "nose",
+   "side": null,
+   "depth": 0.9,
+   "sway": 0
+  },
+  {
+   "id": 16,
+   "name": "입",
+   "folders": [
+    "머리"
+   ],
+   "file": "016.png",
+   "bbox": [
+    469,
+    545,
+    531,
+    563
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0
+  },
+  {
+   "id": 17,
+   "name": "입 벌림",
+   "folders": [
+    "머리"
+   ],
+   "file": "017.png",
+   "bbox": [
+    471,
+    532,
+    529,
+    583
+   ],
+   "visible": false,
+   "blend": "normal",
+   "role": "mouth_open",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0
+  },
+  {
+   "id": 18,
+   "name": "옆머리 왼쪽",
+   "folders": [
+    "머리"
+   ],
+   "file": "018.png",
+   "bbox": [
+    297,
+    297,
+    393,
+    863
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "side_hair",
+   "side": "L",
+   "depth": 0.3,
+   "sway": 0.8
+  },
+  {
+   "id": 19,
+   "name": "옆머리 오른쪽",
+   "folders": [
+    "머리"
+   ],
+   "file": "019.png",
+   "bbox": [
+    607,
+    297,
+    703,
+    863
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "side_hair",
+   "side": "R",
+   "depth": 0.3,
+   "sway": 0.8
+  },
+  {
+   "id": 20,
+   "name": "앞머리",
+   "folders": [
+    "머리"
+   ],
+   "file": "020.png",
+   "bbox": [
+    307,
+    148,
+    693,
+    403
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "front_hair",
+   "side": null,
+   "depth": 1,
+   "sway": 0.35
+  },
+  {
+   "id": 21,
+   "name": "머리핀 (고리)",
+   "folders": [
+    "머리"
+   ],
+   "file": "021.png",
+   "bbox": [
+    603,
+    243,
+    688,
+    328
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "accessory",
+   "side": null,
+   "depth": 0.8,
+   "sway": 0.15
+  }
+ ]
+}

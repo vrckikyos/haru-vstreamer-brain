@@ -6,6 +6,7 @@
 ## 1. 이 프로젝트는
 - 치지직에서 방송할 **AI 버추얼 스트리머 '하루'의 두뇌**(성격 + 대답 + 학습)를 만드는 프로젝트. 지금은 1단계(캐릭터 만들기) 완료, 방송 프로그램 연결 전.
 - 하루: 지구의 힙합이 좋아서 행성 '아델리아'에서 온, 행성에 생명을 불어넣는 여신. 가상 캐릭터.
+- 앞을 못 봄(2026-12-06 새 컨셉): 눈의 빛을 아델리아 중심에 생명의 원천으로 심어서 늘 눈을 감고 있음. 청각 · 감각이 예민해져 소리의 파동으로 물체를 알아채고, 채팅은 목소리처럼 들림. 불쌍한 캐릭터로 다루지 않음(규칙 R013). 그림은 눈감음 · 시스루 베일(썼다 벗었다) 버전. 리깅은 Cubism 에디터로 하기로 함.
 - **'학습' = 모델 재훈련이 아님.** 성격 YAML(`persona/`) + 방송 기록 DB(`runtime.db`)에 쌓고, 채팅마다 관련된 것만 꺼내 AI에게 넘기는 방식.
 - 코드: `vstreamer/` (파이썬 3.13, 외부 라이브러리는 pyyaml · obsws-python · chess만. HTTP는 urllib).
 
@@ -64,7 +65,22 @@ python tests/run_all.py               # 전체 테스트 (AI 안 부름, 0원) �
 | `engine/music.py` · `ears.py` | 음반 저장소 · 하루의 감상 / Gemini로 노래 듣기 |
 | `engine/games/` | 끝말잇기 · 초성 · 힙합퀴즈 · 밸런스 · 스무고개 · 체스 · 오목 · 바둑 · 장기 |
 | `engine/report.py` · `broadcast.py` | 방송 리포트 · 윈도우 알림 / 방종인사 + OBS 끄기 |
-| `tests/` | 가짜 서버 · dryrun 테스트 8개 (181개 항목) + `run_all.py` |
+| `engine/avatar.py` | 아바타 화면(`auto_rig`)에 표정 · 말하기 보내기. 대답 단어로 표정 고름. 화면이 꺼져 있으면 조용히 건너뜀 (`config.yaml`의 `avatar`) |
+| `tests/` | 가짜 서버 · dryrun 테스트 9개 (271개 항목) + `run_all.py` |
+
+## 5-1. 아바타 (`auto_rig/`, 저장소 맨 위 폴더)
+- **자체 화면 방식으로 결정 (2026-12-06)**: VTube Studio는 Live2D(.moc3)만 받는데 .moc3는 비공개 형식이라 만들지 않음. 하루는 얼굴 추적이 필요 없으니 자체 화면 + OBS 브라우저 소스로 방송.
+- `python auto_rig.py 하루.psd` → 레이어 이름으로 역할 자동 분류(`rules.py`) → `models/<이름>/` → 브라우저 화면(WebGL, `viewer/`). 포트 8765.
+- 두뇌 연결: `POST /api/avatar {expression, seconds, audio, hold}` → 열린 화면들에 SSE(`/api/events`)로 전달. 표정: neutral · smile · excited · pout · surprised · sad · shy.
+- 필요 라이브러리는 `auto_rig/requirements.txt` (psd-tools, pillow, numpy) — `vstreamer/`와 따로.
+- 하루 PSD: PixAI 그림(상반신으로 자름)을 **See-through**(AI 자동 레이어 분리, 저장소 밖 `C:\Users\unhye\AI_tools\see-through`, blockswap 방식만 됨)로 나눔 → `캐릭터_그림/하루_레이어_상반신.psd` → 모델 `하루`. 벌린 입은 `auto_rig.py`가 자동으로 그림. 자세한 건 `auto_rig/README.md`.
+- AI가 다시 그린 눈동자 · 장식 → 변환할 때 원본 그림으로 '보이는 부분' 색을 되살림. **작은 부분(눈 · 입 · 장식)과 합친 몸에만** — 머리카락 · 얼굴 같은 큰 레이어에 하면 위에 겹친 머리카락 외곽선이 찍혀서 움직일 때 선만 남음(2026-12-06 실제 문제). 팔 · 목 · 옷은 따로 안 움직이니 한 장으로 합침(경계선 방지). 머리핀 빛은 원본과의 차이로 되살려 핀 레이어에 붙임. PixAI에서 입/눈만 고친 그림은 `--mouth-open` · `--eyes-closed`로 달라진 부분만 오려 넣음.
+- 고개 돌리기는 전문 Live2D처럼 '머리 전체를 감싸는 큰 틀 하나': 움직임이 레이어가 아니라 **자리**로 정해짐 → 같은 자리의 얼굴 · 귀 · 머리카락은 똑같이 움직여 안 떨어짐. 얼굴 가운데만 볼록하게 더 밀리고(`HEAD_BULGE`), 눈 · 코 · 입 · 앞머리는 가운데에서만 조금 더(`HEAD_EXTRA`, 가장자리에서 0). `rig.js`의 `headBulge`.
+- 머리핀은 밑의 머리카락(`ly.attach`, 그림이 겹치는 정도로 자동 결정)의 흔들림을 그대로 따라감. 하루는 `--pin-on-bangs`로 핀을 앞머리 오른쪽 위로 옮겨 붙임(`pin_on_bangs`, 앞머리 바로 위 순서). 뒷머리 · 옆머리는 눈 높이(`hairRoot`) 아래부터 흔들림.
+- 가슴: 몸 레이어의 가슴 자리(얼굴 크기로 어림, `anchors.chest`로 바꿀 수 있음)만 짧은 추 물리로 살짝 출렁임 (윗부분 고정, `bustWeight`).
+- 입 립싱크는 단계 그림: 다문 입 → `mouth_half`(조금 벌린 입, `--mouth-half`) → `mouth_open`. 위 단계를 덮어 가며 바꿈. 감은 눈도 윗눈꺼풀이 내려온 뒤 덮음.
+- 모음 입(`mouth_i/u/e/o` + `mouth_open`=아, `--mouth-i` 등)이 2개 이상이면 모음 모드: 크기는 `mouthOpen`, 모양은 `vowelNow`. 두뇌가 `text`를 보내면 한글 중성으로 모음 순서(`buildTalkLine`), 소리 · 마이크는 주파수 비율로 어림(`guessVowel`). 모음 그림끼리는 위 그림부터 투명도를 나눠 섞음(`updateVowelAlpha`). 그려 넣은 벌린 입에는 입꼬리 올림을 약하게(세게 하면 V자로 꺾임).
+- 화면은 캐릭터가 그려진 곳에 맞추고, 아래가 잘린 상반신은 잘린 선을 화면 맨 아래에 붙임. 모델을 빨리 바꿔도 마지막 것만 올림(`loadToken`).
 
 ## 6. 작업할 때 알아둘 것 (막혔던 것들)
 - 이 PC의 파이썬: `%LOCALAPPDATA%\Programs\Python\Python313\python.exe` (Bash 도구 PATH엔 없음). 한글 출력 깨지면 `-X utf8`.
@@ -78,5 +94,5 @@ python tests/run_all.py               # 전체 테스트 (AI 안 부름, 0원) �
 ## 7. 지금 상태 (2026-12-05)
 - ✅ 성격 질문지 12개 완료, 기능 구현 완료, 테스트 181개 통과, Gemini 무료로 실제 대화 확인.
 - ⏳ Claude 키로 실제 확인 못 함 (대답 품질, 캐시, 웹 검색, 비용).
-- ⏳ 방송 연결(치지직 채팅, TTS, 아바타, OBS) 전.
+- ⏳ 방송 연결(치지직 채팅, TTS, OBS) 전. 아바타는 자동 리깅 화면(`auto_rig/`) + 두뇌 연결까지 완료 (2026-12-06, 테스트 271개 통과). 하루 PSD도 만들어 화면에서 움직임 확인함 (2026-12-06).
 - 다음 작업 순서는 `나중에_할_일.md` 맨 위 "다음에 할 순서" 참고.

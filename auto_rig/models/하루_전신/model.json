@@ -1,0 +1,421 @@
+{
+ "name": "하루_전신",
+ "source": "haru_front.psd",
+ "width": 1280,
+ "height": 1280,
+ "scale": 1.0,
+ "anchors": {
+  "head_center": [
+   643.5,
+   152.5
+  ],
+  "head_radius": 77.5,
+  "neck": [
+   643.5,
+   230
+  ],
+  "body_bottom": [
+   643.5,
+   809
+  ]
+ },
+ "layers": [
+  {
+   "id": 0,
+   "name": "back hair",
+   "folders": [],
+   "file": "000.png",
+   "bbox": [
+    432,
+    58,
+    850,
+    614
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "back_hair",
+   "side": null,
+   "depth": -0.7,
+   "sway": 1.0
+  },
+  {
+   "id": 1,
+   "name": "handwear-r",
+   "folders": [],
+   "file": "001.png",
+   "bbox": [
+    470,
+    265,
+    587,
+    675
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "arm",
+   "side": "R",
+   "depth": 0.05,
+   "sway": 0.0
+  },
+  {
+   "id": 2,
+   "name": "handwear-l",
+   "folders": [],
+   "file": "002.png",
+   "bbox": [
+    695,
+    266,
+    813,
+    675
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "arm",
+   "side": "L",
+   "depth": 0.05,
+   "sway": 0.0
+  },
+  {
+   "id": 3,
+   "name": "neck",
+   "folders": [],
+   "file": "003.png",
+   "bbox": [
+    617,
+    186,
+    665,
+    262
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "neck",
+   "side": null,
+   "depth": -0.1,
+   "sway": 0.0
+  },
+  {
+   "id": 4,
+   "name": "bottomwear",
+   "folders": [],
+   "file": "004.png",
+   "bbox": [
+    361,
+    454,
+    926,
+    1252
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "skirt",
+   "side": null,
+   "depth": 0.0,
+   "sway": 0.45
+  },
+  {
+   "id": 5,
+   "name": "topwear",
+   "folders": [],
+   "file": "005.png",
+   "bbox": [
+    501,
+    245,
+    781,
+    809
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "body",
+   "side": null,
+   "depth": 0.0,
+   "sway": 0.0
+  },
+  {
+   "id": 6,
+   "name": "eyebrow-l",
+   "folders": [],
+   "file": "006.png",
+   "bbox": [
+    651,
+    142,
+    686,
+    149
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "brow",
+   "side": "L",
+   "depth": 0.75,
+   "sway": 0.0
+  },
+  {
+   "id": 7,
+   "name": "eyebrow-r",
+   "folders": [],
+   "file": "007.png",
+   "bbox": [
+    593,
+    142,
+    630,
+    149
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "brow",
+   "side": "R",
+   "depth": 0.75,
+   "sway": 0.0
+  },
+  {
+   "id": 8,
+   "name": "face",
+   "folders": [],
+   "file": "008.png",
+   "bbox": [
+    583,
+    75,
+    704,
+    230
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "face",
+   "side": null,
+   "depth": 0.35,
+   "sway": 0.0
+  },
+  {
+   "id": 9,
+   "name": "ears-r",
+   "folders": [],
+   "file": "009.png",
+   "bbox": [
+    584,
+    164,
+    604,
+    195
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "ear",
+   "side": "R",
+   "depth": -0.2,
+   "sway": 0.0
+  },
+  {
+   "id": 10,
+   "name": "nose",
+   "folders": [],
+   "file": "010.png",
+   "bbox": [
+    639,
+    182,
+    644,
+    192
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "nose",
+   "side": null,
+   "depth": 0.9,
+   "sway": 0.0
+  },
+  {
+   "id": 11,
+   "name": "mouth",
+   "folders": [],
+   "file": "011.png",
+   "bbox": [
+    629,
+    203,
+    653,
+    207
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0
+  },
+  {
+   "id": 21,
+   "name": "입 벌림 (자동)",
+   "folders": [],
+   "file": "021.png",
+   "bbox": [
+    628.8,
+    200.9,
+    652.8,
+    218.9
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth_open",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0,
+   "auto": true
+  },
+  {
+   "id": 12,
+   "name": "ears-l",
+   "folders": [],
+   "file": "012.png",
+   "bbox": [
+    680,
+    164,
+    701,
+    195
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "ear",
+   "side": "L",
+   "depth": -0.2,
+   "sway": 0.0
+  },
+  {
+   "id": 13,
+   "name": "eyelash-l",
+   "folders": [],
+   "file": "013.png",
+   "bbox": [
+    653,
+    156,
+    690,
+    178
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "lash",
+   "side": "L",
+   "depth": 0.65,
+   "sway": 0.0
+  },
+  {
+   "id": 14,
+   "name": "eyelash-r",
+   "folders": [],
+   "file": "014.png",
+   "bbox": [
+    592,
+    156,
+    628,
+    178
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "lash",
+   "side": "R",
+   "depth": 0.65,
+   "sway": 0.0
+  },
+  {
+   "id": 15,
+   "name": "eyewhite-r",
+   "folders": [],
+   "file": "015.png",
+   "bbox": [
+    598,
+    159,
+    626,
+    177
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_white",
+   "side": "R",
+   "depth": 0.6,
+   "sway": 0.0
+  },
+  {
+   "id": 16,
+   "name": "eyewhite-l",
+   "folders": [],
+   "file": "016.png",
+   "bbox": [
+    656,
+    159,
+    683,
+    177
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_white",
+   "side": "L",
+   "depth": 0.6,
+   "sway": 0.0
+  },
+  {
+   "id": 17,
+   "name": "irides-r",
+   "folders": [],
+   "file": "017.png",
+   "bbox": [
+    605,
+    159,
+    624,
+    176
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "iris",
+   "side": "R",
+   "depth": 0.62,
+   "sway": 0.0
+  },
+  {
+   "id": 18,
+   "name": "irides-l",
+   "folders": [],
+   "file": "018.png",
+   "bbox": [
+    658,
+    159,
+    677,
+    177
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "iris",
+   "side": "L",
+   "depth": 0.62,
+   "sway": 0.0
+  },
+  {
+   "id": 19,
+   "name": "headwear",
+   "folders": [],
+   "file": "019.png",
+   "bbox": [
+    684,
+    134,
+    708,
+    162
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "accessory",
+   "side": null,
+   "depth": 0.8,
+   "sway": 0.15
+  },
+  {
+   "id": 20,
+   "name": "front hair",
+   "folders": [],
+   "file": "020.png",
+   "bbox": [
+    570,
+    67,
+    702,
+    383
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "front_hair",
+   "side": null,
+   "depth": 1.0,
+   "sway": 0.35
+  }
+ ]
+}

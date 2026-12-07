@@ -18,7 +18,7 @@ PROJECT = HERE.parent
 # (테스트 파일, AI 연결을 dryrun으로 바꿔서 돌릴지)
 TESTS = [("test_brain.py", True), ("test_games.py", True), ("test_cost.py", False),
          ("test_events.py", False), ("test_free.py", False), ("test_lyrics.py", False),
-         ("test_search.py", False), ("test_rap.py", False)]
+         ("test_search.py", False), ("test_rap.py", False), ("test_avatar.py", False)]
 
 
 def make_copy(dst: Path, dryrun: bool) -> None:

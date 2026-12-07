@@ -1,0 +1,3 @@
+psd-tools>=1.9   # PSD 레이어 읽기
+pillow>=10       # 그림 저장
+numpy>=1.26      # 테스트 PSD 만들기

@@ -1,0 +1,492 @@
+{
+ "name": "하루",
+ "source": "haru_upper.psd",
+ "width": 1280,
+ "height": 1280,
+ "scale": 1.0,
+ "anchors": {
+  "head_center": [
+   642.5,
+   217.5
+  ],
+  "head_radius": 125.5,
+  "neck": [
+   642.5,
+   343
+  ],
+  "body_bottom": [
+   642.5,
+   1280
+  ]
+ },
+ "layers": [
+  {
+   "id": 0,
+   "name": "back hair",
+   "folders": [],
+   "file": "000.png",
+   "bbox": [
+    269,
+    37,
+    1015,
+    1023
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "back_hair",
+   "side": null,
+   "depth": -0.7,
+   "sway": 1.0
+  },
+  {
+   "id": 1,
+   "name": "몸 (옷 · 팔 · 목 합침)",
+   "folders": [],
+   "file": "001.png",
+   "bbox": [
+    336,
+    284,
+    948,
+    1280
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "body",
+   "side": null,
+   "depth": 0.0,
+   "sway": 0.0,
+   "merged": [
+    "handwear-r",
+    "handwear-l",
+    "neck",
+    "topwear"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "ears-r",
+   "folders": [],
+   "file": "005.png",
+   "bbox": [
+    532,
+    223,
+    572,
+    281
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "ear",
+   "side": "R",
+   "depth": -0.2,
+   "sway": 0.0
+  },
+  {
+   "id": 6,
+   "name": "ears-l",
+   "folders": [],
+   "file": "006.png",
+   "bbox": [
+    709,
+    223,
+    750,
+    281
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "ear",
+   "side": "L",
+   "depth": -0.2,
+   "sway": 0.0
+  },
+  {
+   "id": 7,
+   "name": "face",
+   "folders": [],
+   "file": "007.png",
+   "bbox": [
+    546,
+    92,
+    739,
+    343
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "face",
+   "side": null,
+   "depth": 0.35,
+   "sway": 0.0
+  },
+  {
+   "id": 8,
+   "name": "nose",
+   "folders": [],
+   "file": "008.png",
+   "bbox": [
+    638,
+    258,
+    647,
+    275
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "nose",
+   "side": null,
+   "depth": 0.9,
+   "sway": 0.0
+  },
+  {
+   "id": 9,
+   "name": "mouth",
+   "folders": [],
+   "file": "009.png",
+   "bbox": [
+    621,
+    295,
+    663,
+    302
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0
+  },
+  {
+   "id": 25,
+   "name": "입 조금 벌림 (그림)",
+   "folders": [],
+   "file": "025.png",
+   "bbox": [
+    616,
+    286,
+    665,
+    313
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth_half",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 24,
+   "name": "입 오 (그림)",
+   "folders": [],
+   "file": "024.png",
+   "bbox": [
+    616,
+    276,
+    665,
+    322
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth_o",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 23,
+   "name": "입 에 (그림)",
+   "folders": [],
+   "file": "023.png",
+   "bbox": [
+    614,
+    280,
+    673,
+    323
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth_e",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 22,
+   "name": "입 우 (그림)",
+   "folders": [],
+   "file": "022.png",
+   "bbox": [
+    630,
+    276,
+    665,
+    312
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth_u",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 21,
+   "name": "입 이 (그림)",
+   "folders": [],
+   "file": "021.png",
+   "bbox": [
+    593,
+    279,
+    691,
+    323
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth_i",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 20,
+   "name": "입 벌림 (그림)",
+   "folders": [],
+   "file": "020.png",
+   "bbox": [
+    622,
+    279,
+    669,
+    320
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "mouth_open",
+   "side": null,
+   "depth": 0.6,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 10,
+   "name": "eyebrow-l",
+   "folders": [],
+   "file": "010.png",
+   "bbox": [
+    663,
+    186,
+    722,
+    196
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "brow",
+   "side": "L",
+   "depth": 0.75,
+   "sway": 0.0
+  },
+  {
+   "id": 11,
+   "name": "eyewhite-r",
+   "folders": [],
+   "file": "011.png",
+   "bbox": [
+    565,
+    217,
+    616,
+    249
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_white",
+   "side": "R",
+   "depth": 0.6,
+   "sway": 0.0
+  },
+  {
+   "id": 12,
+   "name": "eyewhite-l",
+   "folders": [],
+   "file": "012.png",
+   "bbox": [
+    670,
+    217,
+    718,
+    249
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_white",
+   "side": "L",
+   "depth": 0.6,
+   "sway": 0.0
+  },
+  {
+   "id": 13,
+   "name": "eyebrow-r",
+   "folders": [],
+   "file": "013.png",
+   "bbox": [
+    562,
+    186,
+    620,
+    196
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "brow",
+   "side": "R",
+   "depth": 0.75,
+   "sway": 0.0
+  },
+  {
+   "id": 14,
+   "name": "irides-l",
+   "folders": [],
+   "file": "014.png",
+   "bbox": [
+    674,
+    218,
+    706,
+    248
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "iris",
+   "side": "L",
+   "depth": 0.62,
+   "sway": 0.0
+  },
+  {
+   "id": 15,
+   "name": "eyelash-l",
+   "folders": [],
+   "file": "015.png",
+   "bbox": [
+    665,
+    209,
+    730,
+    251
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "lash",
+   "side": "L",
+   "depth": 0.65,
+   "sway": 0.0
+  },
+  {
+   "id": 26,
+   "name": "감은 눈 L (그림)",
+   "folders": [],
+   "file": "026.png",
+   "bbox": [
+    659,
+    186,
+    746,
+    265
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_closed",
+   "side": "L",
+   "depth": 0.65,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 16,
+   "name": "irides-r",
+   "folders": [],
+   "file": "016.png",
+   "bbox": [
+    579,
+    217,
+    612,
+    248
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "iris",
+   "side": "R",
+   "depth": 0.62,
+   "sway": 0.0
+  },
+  {
+   "id": 17,
+   "name": "eyelash-r",
+   "folders": [],
+   "file": "017.png",
+   "bbox": [
+    554,
+    210,
+    618,
+    241
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "lash",
+   "side": "R",
+   "depth": 0.65,
+   "sway": 0.0
+  },
+  {
+   "id": 27,
+   "name": "감은 눈 R (그림)",
+   "folders": [],
+   "file": "027.png",
+   "bbox": [
+    549,
+    188,
+    626,
+    275
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "eye_closed",
+   "side": "R",
+   "depth": 0.65,
+   "sway": 0.0,
+   "from_image": true
+  },
+  {
+   "id": 19,
+   "name": "front hair",
+   "folders": [],
+   "file": "019.png",
+   "bbox": [
+    516,
+    45,
+    736,
+    611
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "front_hair",
+   "side": null,
+   "depth": 1.0,
+   "sway": 0.35
+  },
+  {
+   "id": 18,
+   "name": "headwear",
+   "folders": [],
+   "file": "018.png",
+   "bbox": [
+    665,
+    103,
+    736,
+    182
+   ],
+   "visible": true,
+   "blend": "normal",
+   "role": "accessory",
+   "side": null,
+   "depth": 0.8,
+   "sway": 0.15,
+   "moved": [
+    -40,
+    -54
+   ]
+  }
+ ]
+}

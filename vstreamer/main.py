@@ -113,7 +113,13 @@ def cmd_chat(brain: Brain, args) -> None:
     print("   /떠올림 : 무엇을 떠올렸는지 보기 켜기/끄기   /끝 : 종료")
     print("   /초기화 : 화면과 대화를 지우고 성격 파일·설정을 다시 읽어서 새로 시작"
           + ("" if brain.test else " (일반 모드라 이미 저장된 기억은 남아요)"))
-    print("   /구독 닉네임 : 구독 반응   /후원 닉네임 1000 메시지 : 후원 반응\n")
+    print("   /구독 닉네임 : 구독 반응   /후원 닉네임 1000 메시지 : 후원 반응")
+    from engine.avatar import Avatar
+    avatar = Avatar(brain.cfg.get("avatar"))
+    if avatar.enabled:
+        print("   🎭 아바타 화면: " + ("연결됨 — 대답할 때 표정과 입이 움직여요" if avatar.send("neutral")
+                                else "꺼져 있음 (auto_rig 폴더에서 python auto_rig.py 를 켜면 연결돼요)"))
+    print()
     viewer, show = "테스트시청자", args.show
     from engine.memory_db import now
     started = now()
@@ -149,6 +155,7 @@ def cmd_chat(brain: Brain, args) -> None:
             else:
                 r = brain.on_donation(ev.group(2), int((ev.group(3) or "1000").replace(",", "")), ev.group(4))
             print(f"🌟 {name}: {r.text}\n")
+            avatar.react(r.text)
             continue
         m = re.match(r"^([^:：]{1,20})[:：]\s*(.+)$", line)
         if m:
@@ -167,6 +174,7 @@ def cmd_chat(brain: Brain, args) -> None:
                 print(f"   │ {ln}")
             print("   └───────────────────")
         print(f"🌟 {name}: {r.text or '(이 채팅은 넘어감)'}\n")
+        avatar.react(r.text)
     u = brain.db.usage_summary(started)
     if u["calls"]:
         from engine.report import money

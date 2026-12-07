@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-size: 13px; }
+body { display: flex; background: #1d1f27; color: #e8e8ee; }
+#stage { flex: 1; position: relative; min-width: 0; }
+#gl { width: 100%; height: 100%; display: block; cursor: grab; }
+#gl:active { cursor: grabbing; }
+#msg { position: absolute; left: 50%; top: 45%; transform: translate(-50%, -50%); text-align: center; line-height: 1.7; color: #ccd; }
+.bg-checker { background: repeating-conic-gradient(#3a3d48 0% 25%, #2e3039 0% 50%) 0 0 / 32px 32px; }
+.bg-green { background: #00b140; }
+.bg-dark { background: #15161b; }
+.bg-none { background: transparent; }
+
+#panel { width: 360px; overflow-y: auto; background: #262833; border-left: 1px solid #383b48; padding: 10px 14px 40px; }
+#panel header { display: flex; align-items: center; gap: 8px; }
+#panel h1 { font-size: 17px; margin: 6px 0; flex: 1; }
+#panel h2 { font-size: 14px; margin: 18px 0 8px; display: flex; align-items: center; gap: 8px; }
+#panel label { display: block; margin: 5px 0; cursor: pointer; }
+.row { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.muted { color: #9a9db0; font-weight: normal; font-size: 12px; }
+select, input, button { font: inherit; color: inherit; background: #1d1f27; border: 1px solid #454959; border-radius: 6px; padding: 3px 6px; }
+button { cursor: pointer; }
+button.small { font-size: 11px; padding: 1px 6px; font-weight: normal; }
+button.primary { background: #4a7de0; border-color: #4a7de0; padding: 6px 16px; margin-top: 10px; }
+#obsUrl { width: 100%; }
+.buttons { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
+.buttons button.on { background: #4a7de0; border-color: #4a7de0; }
+
+.slider { display: grid; grid-template-columns: 96px 1fr 40px; align-items: center; gap: 6px; margin: 3px 0; }
+.slider input { padding: 0; }
+.slider.manual span:first-child { color: #ffcf6b; }
+.slider output { text-align: right; color: #9a9db0; font-size: 11px; }
+
+.layer { display: grid; grid-template-columns: 18px 1fr 132px; gap: 6px; align-items: center; padding: 2px 0; border-bottom: 1px solid #30323d; }
+.layer .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.layer .name small { color: #7f8296; }
+.layer.other .name { color: #ffb36b; }
+.layer.edited select { border-color: #ffcf6b; }
+#warnings div { background: #4a3a22; border-radius: 6px; padding: 5px 8px; margin: 4px 0; font-size: 12px; }
+
+/* OBS 모드: 조절판 숨기고 배경 투명 */
+body.obs { background: transparent; }
+body.obs #panel { display: none; }
+body.obs #gl { cursor: default; }
